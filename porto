@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0; url=https://azzahportofolio.vercel.app/">
+  <link rel="canonical" href="https://azzahportofolio.vercel.app/">
+  <title>Redirecting...</title>
+  <script>
+    window.location.replace("https://azzahportofolio.vercel.app/");
+  </script>
+</head>
+<body>
+  <p>Redirecting... <a href="https://azzahportofolio.vercel.app/">Click here if not redirected</a></p>
+</body>
+</html>
